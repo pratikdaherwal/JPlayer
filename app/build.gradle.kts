@@ -9,7 +9,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.pratikprojects.jplayer"
+        applicationId = "com.amazon.avod.thirdpartyclient"
         minSdk = 35
         targetSdk = 37
         versionCode = 1
